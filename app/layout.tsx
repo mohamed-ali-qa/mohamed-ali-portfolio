@@ -10,7 +10,7 @@ const ubuntu = Ubuntu({
 });
 
 export const metadata: Metadata = {
-  title: "QA Tester Portfolio",
+  title: "Muhamed Ali | QA Tester",
   description:
     "Automated and manual software testing: Selenium, Postman, Jira, Cypress and more.",
 };
@@ -22,7 +22,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={ubuntu.variable}>
-      <body className="wrap min-h-screen bg-background font-sans antialiased">
+      <body className="min-h-screen bg-background font-sans antialiased">
         {children}
       </body>
     </html>

@@ -25,7 +25,7 @@ export default defineConfig({
   // },
   media: {
     tina: {
-      mediaRoot: "projects",
+      mediaRoot: "",
       publicFolder: "public",
     },
   },
@@ -50,11 +50,43 @@ export default defineConfig({
             name: "image",
             label: "Project image",
             accept: "image",
+            uploadDir: () => "projects",
           },
           { type: "string", name: "caseBrief", label: "Case brief" },
           { type: "string", name: "description", label: "Description" },
           { type: "string", name: "tags", label: "Tags", list: true },
-          { type: "string", name: "sourceUrl", label: "Source URL" },
+          {
+            type: "string",
+            name: "BugReportsURL",
+            label: "Bug Reports URL",
+          },
+          {
+            type: "string",
+            name: "TestCasesURL",
+            label: "Test Cases URL",
+          },
+        ],
+      },
+      
+      {
+        name: "about",
+        label: "about",
+        path: "content",
+        format: "md",
+        match: {
+          include: "about",
+        },
+        fields: [
+          { type: "string", name: "githubUrl", label: "GitHub URL" },
+          { type: "string", name: "linkedinUrl", label: "LinkedIn URL" },
+          { type: "string", name: "email", label: "Email Address" },
+          {
+            type: "image",
+            name: "cv",
+            label: "CV / Resume",
+            accept: "pdf",
+            uploadDir: () => "about",
+          },
         ],
       },
     ],
