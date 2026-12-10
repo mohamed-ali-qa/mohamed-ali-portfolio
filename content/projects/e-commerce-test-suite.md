@@ -1,8 +1,9 @@
 ---
 sourceUrl: facebook.com
-title: E-commerce test suite
+title: PayPulse – Manual QA Test Suite
+image: /projects/paypulse_laptop_mockup.png
 caseBrief: 6 Bugs Found in 73 Test Cases
-description: 'PayPulse – Manual QA Test Suite  Designed and executed 73 test cases across 14 modules of a multi-currency expense management web app, covering functional, UI, boundary, role-based and responsive testing. Results: 67 passed and 6 failed, exposing 5 defects, including a broken access control issue, a 10x currency conversion error, and a missing compliance check.  Tools: Google Sheets, Chrome DevTools, Brave, Windows'
+description: 'Designed and executed 73 test cases across 14 modules of a multi-currency expense management web app, covering functional, UI, boundary, role-based and responsive testing. Results: 67 passed and 6 failed, exposing 5 defects, including a broken access control issue, a 10x currency conversion error, and a missing compliance check.  Tools: Google Sheets, Chrome DevTools, Brave, Windows'
 tags:
   - MANUAL
   - GOOGLE SHEETS
