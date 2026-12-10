@@ -1,11 +1,13 @@
 ---
-title: E-commerce test suite
-caseBrief: 12 bugs found in 60 test cases
-description: 'A thorough pass through sign-in, cart, and checkout. Each issue includes clear steps, screenshots, and a severity rating.'
+sourceUrl: facebook.com
+title: PayPulse – Manual QA Test Suite
+image: /projects/paypulse_laptop_mockup.png
+caseBrief: 6 Bugs Found in 73 Test Cases
+description: 'Designed and executed 73 test cases across 14 modules of a multi-currency expense management web app, covering functional, UI, boundary, role-based and responsive testing. Results: 67 passed and 6 failed, exposing 5 defects, including a broken access control issue, a 10x currency conversion error, and a missing compliance check.  Tools: Google Sheets, Chrome DevTools, Brave, Windows'
 tags:
   - MANUAL
-  - JIRA
-  - TESTRAIL
-sourceUrl: facebook.com
+  - GOOGLE SHEETS
+BugReportsURL: 'https://docs.google.com/spreadsheets/d/1lTXVLH3n--xDdcnBHV-1AsiNAH70HRZjib_yUo5jbaI/edit?usp=sharing'
+TestCasesURL: 'https://docs.google.com/spreadsheets/d/1HceT5qMqhqUXN5xY9Bxc5LoAG3K4pezW8gchDwZsip8/edit?usp=sharing'
 ---
 
