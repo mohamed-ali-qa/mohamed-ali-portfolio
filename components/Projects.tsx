@@ -111,7 +111,7 @@ function Projects({ projects }: { projects: ProjectCardData[] }) {
                       aria-label={`View Bug reports for ${project.title}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="border-2 border-ink bg-brand-yellow py-2 text-center text-[13px] font-bold text-foreground shadow-[4px_4px_0_var(--ink)] transition-all duration-20 hover:translate-x-1 hover:translate-y-1 hover:shadow-none focus-visible:translate-x-1 focus-visible:translate-y-1 focus-visible:shadow-none"
+                      className="border-2 border-ink bg-brand-yellow py-2 text-center text-[13px] text-ink font-bold  shadow-[4px_4px_0_var(--ink)] transition-all duration-20 hover:translate-x-1 hover:translate-y-1 hover:shadow-none focus-visible:translate-x-1 focus-visible:translate-y-1 focus-visible:shadow-none"
                     >
                       Bug Reports
                     </Link>
@@ -119,7 +119,7 @@ function Projects({ projects }: { projects: ProjectCardData[] }) {
                     <span
                       aria-disabled="true"
                       aria-label={`Bug reports unavailable for ${project.title}`}
-                      className="border-2 border-ink bg-brand-yellow py-2 text-center text-[13px] font-bold text-foreground opacity-50 shadow-[4px_4px_0_var(--ink)]"
+                      className="border-2 border-ink bg-brand-yellow py-2 text-center text-[13px] text-ink font-bold opacity-50 shadow-[4px_4px_0_var(--ink)]"
                     >
                       Bug Reports
                     </span>
