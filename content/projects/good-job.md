@@ -1,9 +1,9 @@
 ---
-title: good job
+title: ShopFlow – Manual QA Test Suite
 image: /projects/sanaie.png
-caseBrief: 25 requests tested with assertions
-description: 'A Selenium suite covering valid and invalid logins, empty fields, and error messages—checked in seconds, not minutes.'
-BugReportsURL: www.youtube.com/
-TestCasesURL: www.youtube.com/
+caseBrief: '33 Bugs Found in 112 Test Cases '
+description: 'Designed and executed 112 test cases across three flows (product catalog, account registration, and cart/checkout) of an e-commerce web app, covering functional, UI, boundary-value, validation and responsive testing. Results: 79 passed and 33 failed, exposing defects including broken price sorting, missing form validation, off-by-one age boundaries, and no stock limit enforcement.  Tools: Google Sheets, Chrome DevTools, Brave, Windows 11'
+BugReportsURL: 'https://docs.google.com/spreadsheets/d/1Z97K5MfiGymJBv8JEa0SI2jpN0ZS6YbRldST3ZzN3kM/edit?usp=sharing'
+TestCasesURL: 'https://docs.google.com/spreadsheets/d/1nl-YBqV2mitnqKDuUMPzTY4ZYRAuMunzSmNTpCRNW0g/edit?usp=sharing'
 ---
 
